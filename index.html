@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Vyapar Udaan</title>
+</head>
+
+<style>
+    .box {
+  border: 3px solid transparent; /* Reserve space for border */
+  transition: border-color 0.3s ease; /* Smooth effect */
+}
+
+.box:hover {
+  border-color: yellow;
+}
+.hover-img {
+    width: 60%;  
+    height: 200%;     /* compress width */
+    height: auto;     /* maintain aspect ratio */
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.new:hover {
+    transform: scale(1.1);     /* grows on hover */
+}
+
+</style>
+
+<body>
+    <!-- Start Header  -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="#home"><img src="img/logo.png" style="width: 140px; height: 50px;"></a>
+            </div>
+            <i class="fas fa-bars menu-bar"></i>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">home</a></li>
+                    <li><a href="#services">services</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#reviews">reviews</a></li>
+                    <li><a href="#pricing">pricing</a></li>
+                    <li><a href="#news">news</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- End Header  -->
+    <!-- Start Home Section  -->
+    <section class="home" id="home"  style="background: #c4fbfb;
+background: linear-gradient(90deg,rgba(194, 255, 255, 1) 0%, rgba(252, 159, 237, 1) 100%); background-size: cover;"> 
+        <div class="container">
+            <div class="home-text">
+                <h2>save time for your Bussiness.</h2>
+                <h1>Grow Your Bussiness!</h1>
+                <p>One platform for all that’s needed to grow your business. We provide complete digital marketing solutions, Website/Software Development & Maintainance, SEO and GST-related services and much more to help you manage and expand your operations smoothly. From online visibility to tax compliance, our all-in-one services support your business growth from start to finish with reliability and ease.</p>
+                <a href="#" class="btn">see our offer</a>
+            </div>
+            <div class="home-img">
+                <img src="img/building.png" style="width: 90%; height: 90%; border-radius: 5px; margin-left: 16px; border: 2px solid white; box-shadow: 0px 0px 70px rgb(234, 255, 0);" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- End Home Section  -->
+    <!-- Start Services Section  -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="serv-box">
+                <div class="serv-heading">
+                    <h3>Digital Marketing</h3>
+                    <h4>Website / Software / ERP / App</h4>
+                </div>
+                <div class="serv-img">
+                    <img src="img/digital_3.png" style="border-radius: 15px; box-shadow: 0 0 10px grey;" alt="">
+                </div>
+                <p>We provide complete online growth services, including Google My Business setup, Website/Software/ERP/App development and maintenance, SEO for better visibility, and business listings on different platforms. We also manage Instagram, YouTube, and other social media accounts to strengthen your brand and reach more customers.
+                </p>
+                <div class="list">
+                    <ul>
+                        <li>Google My Business</li>
+                        <li>Website Development & Maintainance</li>
+                        <li>ERP Development & Maintainance</li>
+                        <li>Software/App Development & Maintainance</li>
+                        <li>Search Engine Optimization (SEO)</li>
+                        <li>Listing (Justdail, Indiamart, Olx, IndiaListing, etc)</li>
+                        <li>Social Media Handle (Instagram, Youtube, etc)</li>
+                    </ul>
+                    <!-- <ul>
+                        <li>warehouses</li>
+                        <li>airports</li>
+                        <li>move in/out</li>
+                        <li>gouvernment facilities</li>
+                        <li>showrooms</li>
+                    </ul> -->
+                </div>
+                <a href="#" class="btn">Try Our Service</a>
+            </div>
+            <div class="serv-box">
+                <div class="serv-heading">
+                    <h3>GST Services</h3>
+                    <h4>Registration / Return / Surrender</h4>
+                </div>
+                <div class="serv-img">
+                    <img src="img/gst_n1.png" style="border-radius: 15px; box-shadow: 0 0 10px grey;" alt="">
+                </div>
+                <p>We provide essential GST and tax services, including GST registration, return filing, surrender, and E-way billing support. Our team also handles accurate and timely ITR filing to keep your business compliant and stress-free. These services help businesses stay organized, meet legal requirements, and focus on growth without financial hassles.
+
+                </p>
+                <div class="list">
+                    <ul>
+                        <li>GST Registration</li>
+                        <li>GST Returns</li>
+                        <li>GST Surrender</li>
+                        <li>E-way Billing Software -</li>
+                        <li>ITR Filling</li>
+                        <li>ITR Filling</li>
+                    </ul>
+                    <!-- <ul>
+                        <li>carpet</li>
+                        <li>seasonal</li>
+                        <li>move in/out</li>
+                        <li>past contruction</li>
+                        <li>express</li>
+                    </ul> -->
+                </div>
+                <a href="#" class="btn">Try Our Service</a>
+            </div>
+        </div>
+        <div class="like">
+            <i class="fas fa-thumbs-up"></i>
+        </div>
+
+
+
+<br><br><br>
+
+
+        <div class="container">
+            <div class="serv-box">
+                <div class="serv-heading">
+                    <h3>E-commerce</h3>
+                    <h4>Listing Products</h4>
+                </div>
+                <div class="serv-img">
+                    <img src="img/ecom1.png" style="border-radius: 15px; box-shadow: 0 0 10px grey;" alt="">
+                </div>
+                <p>Provides you listing products on Meesho, Flipkart, Myntra, Amazon, and all other e-commerce platforms. Our support includes creating high-quality listings, optimizing product details, managing categories, and improving visibility. With our expertise, sellers can easily grow their online presence, reach more customers, and increase sales across multiple marketplaces efficiently.
+                </p>
+                <div class="list">
+                    <ul>
+                        <li>Meesho</li>
+                        <li>Flipkart</li>
+                        <li>Myntra</li>
+                        <li>Amazon</li>
+                        <li>All other E-Commerce platform</li>
+                    </ul>
+                    <!-- <ul>
+                        <li>warehouses</li>
+                        <li>airports</li>
+                        <li>move in/out</li>
+                        <li>gouvernment facilities</li>
+                        <li>showrooms</li>
+                    </ul> -->
+                </div>
+                <a href="#" class="btn">Try Our Service</a>
+            </div>
+            <div class="serv-box">
+                <div class="serv-heading">
+                    <h3>Others Services</h3>
+                    <h4>Registration</h4>
+                </div>
+                <div class="serv-img">
+                    <img src="img/services1.png" style="border-radius: 15px; box-shadow: 0 0 10px grey;" alt="">
+                </div>
+                <p>We provide hassle-free business registrations, including MSME, FSSAI (Basic, State, and Central), Importer–Exporter Code, Trademark, and Shop & Establishment registration. Our services also include ISO certification, TAN registration, GEM registration, construction-related documentation, and Proprietorship setup. We ensure quick processing, correct documentation, and complete guidance for smooth compliance.
+
+                </p>
+                <div class="list">
+                    <ul>
+                        <li>MSME Registration</li>
+                        <li>FSSAI Basic Registration</li>
+                        <li>FSSAI State License</li>
+                        <li>FSSAI Central License</li>
+                        <li>Importer - Exporter Code</li>
+                        <li>Trademark Registration</li>
+                        <li>Shop Registration Under Shop & Establishment Act -</li>
+                    </ul>
+                    <ul>
+                        <li>ISO Registration</li>
+                        <li>TAN Registration</li>
+                        <li>GEM Registration</li>
+                        <li>past contruction</li>
+                        <li>Proprietorship Registration</li>
+                    </ul>
+                </div>
+                <a href="#" class="btn">Try Our Service</a>
+            </div>
+        </div>
+        <div class="like">
+            <i class="fas fa-thumbs-up"></i>
+        </div>
+    </section>
+    <!-- End Services Section  -->
+    <!-- Start About Section  -->
+    <section class="about" id="about" style="background-image: url(img/gradient_8.png); background-size: cover;">
+        <div class="container">
+            <h2>why choose us</h2>
+            <div class="about-container">
+                <div class="box" style="background-color: white;">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Premium Services</h3>
+                    <p>We provide premium-quality services designed to deliver the best results with complete reliability and customer satisfaction.</p>
+                </div>
+                
+                <div class="box" style="background-color: white;">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Affordable Cost</h3>
+                    <p>Our services are offered at affordable and transparent prices, ensuring high value without compromising on quality.</p>
+                </div>
+                
+                <div class="box" style="background-color: white;">
+                    <i class="fas fa-hand-holding"></i>
+                    <h3>Eco Friendly</h3>
+                    <p>We follow eco-friendly practices to ensure our solutions are safe, sustainable, and beneficial for the environment.</p>
+                </div>
+                
+                <div class="box" style="background-color: white;">
+                    <i class="fab fa-bitbucket"></i>
+                    <h3>Special Equipment</h3>
+                    <p>We use advanced and specialized equipment to deliver accurate, fast, and efficient services for all your needs.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <!-- End About Section  -->
+    <!-- Start Reviews Section  -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2>what customer say</h2>
+            <div class="review-content" id="review-content">
+                <div class="review-box active">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua ut enim ad minim veniam. Quis nostrud exercitation ullamco laboris
+                        nisi ut</p>
+                    <img src="img/p1.jpg" alt="">
+                    <div class="profile-desc">
+                        <h5>amonde willam</h5>
+                        <span>new york, USA</span>
+                    </div>
+                </div>
+                <div class="review-box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua ut enim ad minim veniam. Quis nostrud exercitation ullamco laboris
+                        nisi ut</p>
+                    <img src="img/p2.jpg" alt="">
+                    <div class="profile-desc">
+                        <h5>amonde willam</h5>
+                        <span>new york, USA</span>
+                    </div>
+                </div>
+                <div class="review-box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua ut enim ad minim veniam. Quis nostrud exercitation ullamco laboris
+                        nisi ut</p>
+                    <img src="img/p3.jpg" alt="">
+                    <div class="profile-desc">
+                        <h5>amonde willam</h5>
+                        <span>new york, USA</span>
+                    </div>
+                </div>
+                <div class="review-box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua ut enim ad minim veniam. Quis nostrud exercitation ullamco laboris
+                        nisi ut</p>
+                    <img src="img/p4.jpg" alt="">
+                    <div class="profile-desc">
+                        <h5>amonde willam</h5>
+                        <span>new york, USA</span>
+                    </div>
+                </div>
+                <div class="review-box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua ut enim ad minim veniam. Quis nostrud exercitation ullamco laboris
+                        nisi ut</p>
+                    <img src="img/p5.jpg" alt="">
+                    <div class="profile-desc">
+                        <h5>amonde willam</h5>
+                        <span>new york, USA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <span id="right-arrow" class="arrow right fa fa-chevron-right"></span>
+        <span id="left-arrow" class="arrow left fa fa-chevron-left"></span>
+        <ul class="dots" id="review-dots">
+            <li class="dot active"></li>
+            <li class="dot"></li>
+            <li class="dot"></li>
+            <li class="dot"></li>
+            <li class="dot"></li>
+        </ul>
+    </section>
+    <!-- End Reviews Section  -->
+    <!-- Start Pricing Section  -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2>choose your Service</h2>
+            <p>You saw different services. Now its time to choose your dedicated service </p>
+            <div class="pricing-container">
+                <div class="price-box">
+                    <h3>Services</h3>
+                    <div class="price" style="font-size: 55px;">
+                        
+                        <h5>Digital</h5> 
+                        <h5>Marketing</h5> 
+                       
+                    </div>
+                    <p>Experienced Developer. Software / Website / ERP /
+                        APP & <span>Maintenance</span>
+                        Grow your Bussiness with our <span>Quality Services</span>
+                        
+                    </p><br><br><br><br><br><br><br><br>
+                    <a href="#" class="btn">Try Now</a>
+                </div>
+                <div class="price-box">
+                    <h3>Services</h3>
+                    <div class="price" style="font-size: 55px;">
+                        
+                        <h5>Product</h5> 
+                        <h5>Listing on E-Commerce</h5> 
+                       
+                    </div>
+                    <p>
+                        We provide expert <span>product listing</span> services to increase your online visibility and boost sales  
+                        across major e-commerce platforms.
+                    </p><br><br><br><br>
+                    <a href="#" class="btn">Try Now</a>
+                </div>
+                <div class="price-box">
+                    <h3>Services</h3>
+                    <div class="price" style="font-size: 55px;">
+                        
+                        
+                        <h5>GST & ITR Services</h5> 
+                       
+                    </div>
+                    <p>
+                        We provide expert GST & Taxation <span>Services</span> ensuring accurate filings, compliance support,  
+                        and smooth financial <span>management</span> for your business.
+                    </p>
+                    <br><br><br><br><br><br><br><br>
+                    <a href="#" class="btn">Try Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Pricing Section  -->
+    <!-- Start News Section  -->
+    <section class="news" id="news">
+        <div class="container">
+            <h2>Here are the samples of our service</h2>
+            <p>We have variety of customers taking service from us we provide them a best Quality work and Maintainance. We have built that trust from our service. Proper support 24/7.
+            </p>
+            <div class="news-container">
+                <div class="new">
+                    <a href="https://dhirendrainternational.com/" target="_blank">
+                        <img src="img/sample_1.png" alt="https://dhirendrainternational.com/"  class="hover-img">
+                    </a>
+                    <!-- <img src="img/sample_1.png" alt="https://dhirendrainternational.com/"  class="hover-img"> -->
+                    <div class="new-text">
+                        <h3>Website for Spices</h3>
+                        <p>"Dhirendra International" this is one of our client website developed by our team.
+                        </p>
+                        <a href="https://dhirendrainternational.com/" target="_blank">Visit Website</a>
+                    </div>
+                </div>
+                <div class="new">
+                    <img src="img/new-2.png" alt="">
+                    <div class="new-text">
+                        <h3>how to clean your house with the new cleaning technology</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, laudantium.
+                        </p>
+                        <a href="#">learn more</a>
+                    </div>
+                </div>
+                <div class="new">
+                    <img src="img/new-3.png" alt="">
+                    <div class="new-text">
+                        <h3>try the new methods to clean your house easy</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, laudantium.
+                        </p>
+                        <a href="#">learn more</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End News Section  -->
+    <!-- Start Contact Section  -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>contact our team</h2>
+            <p>You can contact our team for getting information about services provided by us.</p>
+            <div class="contact-container">
+                <div class="contact-left">
+                    <form action="#">
+                        <div class="form-group">
+                            <input type="text" name="" placeholder="Enter Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="" placeholder="Enter Your email">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="" placeholder="Subject...">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="" placeholder="Message Here ..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <button class="btn">Send <i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+                <div class="contact-right">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3444.7854617275834!2d78.01523588172675!3d30.300168609808644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3909298063196929%3A0xd576843c5a655d11!2sTHDC%20Colony%2C%20Dehrakhas%2C%20Patel%20Nagar%2C%20Dehradun%2C%20Uttarakhand%20248001!5e0!3m2!1sen!2sin!4v1764847929155!5m2!1sen!2sin" width="100%" height="450" style="border:2;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Contact Section  -->
+    <!-- Start Footer Section  -->
+    <footer  style="background-image: url(img/gradient_12.png);">
+        <div class="container">
+            <div class="box">
+                <img src="img/logo.png" alt="">
+                <a href="#" class="btn">Try Our Service</a>
+            </div>
+            <div class="box">
+                <h4 style="color: white;">contact</h4>
+                <a href="tel:62070 79618" style="color: white;">62070 79618</a>
+                <span style="color: white;">India</span>
+                <span style="color: white;">Dehradun, 248001, Uttarakhand</span>
+                <a href="#contact" class="map" style="color: yellow;">view map</a>
+            </div>
+            <div class="box">
+                <h4 style="color: white;">subscribe to our newsletter</h4>
+                <div class="form">
+                    <input type="text" name="" placeholder="your@email.com">
+                    <button>send</button>
+                </div>
+                <div class="social-media">
+                    <a href="#" style="color: white;"><i class="fab fa-facebook-square"></i></a>
+                    <a href="#" style="color: white;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: white;"><i class="fab fa-youtube"></i></a>
+                    <a href="#" style="color: white;"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p style="color: white;">&copy; 2025 All Right Reserved <span style="color: yellow; font-weight: bold;">Vyapar Udaan</span></p>
+        </div>
+    </footer>
+    <!-- End Footer Section  -->
+
+
+    <script src="https://kit.fontawesome.com/9e5ba2e3f5.js" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
